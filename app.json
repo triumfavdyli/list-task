@@ -1,0 +1,21 @@
+{
+  "expo": {
+    "name": "Task List",
+    "slug": "list-task",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#F6F1EB"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F6F1EB"
+      }
+    }
+  }
+}
